@@ -73,7 +73,7 @@ h1, h2, .logo, .stopka-logo, .zakup strong {
   border-radius: 0;
 }
 .szukaj .przycisk { width: 110px; height: 48px; }
-.skroty { white-space: nowrap; margin-left: 24px; display: flex; gap: 48px; margin-left: auto; }
+.skroty { display: flex; gap: 48px; margin-left: auto; padding-left: 24px; white-space: nowrap; }
 .menu { display: flex; flex-wrap: wrap; gap: 8px 38px; padding-block: 34px 20px; font-weight: 600; }
 .komunikat { padding: 14px 24px; background: var(--atrament); color: #fff; text-align: center; }
 
